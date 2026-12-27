@@ -15,14 +15,11 @@ Graduate researcher at Texas Tech University (Master of Computer Applications). 
 
 **Also**
 - 🤖 **Google Gemma 4 Developer Agent** (Kaggle): tool-use LoRA on Gemma 4
-- 📄 *A Trace Language Theory of Agents*, under review at AAAI
 
 **Selected repositories**
 | Project | What it shows |
 |---|---|
 | [agentic_verification](https://github.com/sweeden-ttu/agentic_verification) | Classifying autonomous agents by the Chomsky hierarchy |
-| [agent-tracing](https://github.com/sweeden-ttu/agent-tracing) | A trace-language framework for agent workflows |
-| [agent-trace-language](https://github.com/sweeden-ttu/agent-trace-language) | Experiments for the AAAI submission |
 | [kaggriculture_1_37_muzero](https://github.com/sweeden-ttu/kaggriculture_1_37_muzero) | The MuZero RL stack behind the Kaggriculture work |
 | [canvas-lms-mcp](https://github.com/sweeden-ttu/canvas-lms-mcp) | An MCP server that connects agents to Canvas LMS |
 
